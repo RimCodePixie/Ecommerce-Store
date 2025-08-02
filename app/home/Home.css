@@ -1,0 +1,21 @@
+.bg-image {
+    /* background-image: url('../../public/shoe.jpg'); */
+    background-size: 100%;
+    /* min-height: 100vh; */
+    background-repeat: no-repeat;
+    padding: 20px 0;
+}
+
+.card {
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.btn{ 
+    justify-content: space-between;
+    width: max-content;
+    vertical-align: top;
+}
